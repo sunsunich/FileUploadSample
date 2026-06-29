@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">FileUpload</string>
+    <string name="upload_progress_header">Upload in progress</string>
+    <string name="upload_progress_text">Uploading files…</string>
+
+    <string name="upload_success_header">Files uploaded successfully</string>
+    <string name="upload_success_text">Tap to proceed</string>
+
+    <string name="add_images_header">Please add your images</string>
+    <string name="add_image">ADD IMAGE</string>
+
+    <string name="select_image">Select image</string>
+    <string name="photo_from_camera">TAKE A PHOTO</string>
+    <string name="file_from_disc">FILE FROM DISK</string>
+    <string name="back">BACK</string>
+    <string name="submit">SUBMIT</string>
+
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+    <string name="delete">Delete</string>
+
+    <!-- errors -->
+    <string name="error_header">Error</string>
+    <string name="error_image_creation">Cannot create a file for an image. Please make sure you have enough space on the
+        device
+    </string>
+    <string name="upload_failure_header">Failed to upload Files</string>
+    <string name="error_photo_too_big">Photo image is too big, please decrease the camera quality</string>
+    <string name="error_image_too_big">Chosen image is too big, please pick a smaller image</string>
+    <string name="error_photo_cannot_read">Cannot open the photo image, please try selecting a file from a disk</string>
+    <string name="error_image_cannot_read">Cannot open the file from a disk, make sure you select an image file</string>
+    <string name="error_images_too_few">Please attach at least one image</string>
+    <string name="error_images_too_many">The total size of attached files is to big, please attach less files or smaller
+        files
+    </string>
+    <string name="file_upload_in_progress">File Upload in Progress</string>
+    <string name="progress_complete">%1$d\%% complete</string>
+
+</resources>

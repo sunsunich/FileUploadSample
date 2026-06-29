@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#FFFFFF</color>
+
+    <color name="primary">#3ec9da</color>
+    <color name="secondary">#FFFFFF</color>
+    <color name="accented">#0d95b5</color>
+    <color name="disabled">#cbd0d1</color>
+    <color name="negative">#f4225b</color>
+
+    <!-- text -->
+    <color name="text_primary">#2b2b2b</color>
+    <color name="text_error">@color/negative</color>
+    <color name="text_secondary">#a1a4a5</color>
+
+    <!-- buttons -->
+    <color name="bnt_back_primary">@color/primary</color>
+    <color name="bnt_back_primary_pressed">@color/accented</color>
+    <color name="bnt_text_primary">#FFFFFF</color>
+
+    <color name="bnt_back_secondary">@color/secondary</color>
+    <color name="bnt_text_secondary">@color/text_secondary</color>
+    <color name="bnt_text_secondary_pressed">@color/accented</color>
+
+    <color name="bnt_back_cancel">@color/negative</color>
+    <color name="bnt_text_cancel">#FFFFFF</color>
+
+    <color name="bnt_back_disabled">#eff2f4</color>
+    <color name="bnt_text_disabled">@color/disabled</color>
+
+</resources>
